@@ -58,6 +58,12 @@ Collect:
 - distribution and pricing clues
 - strengths, weaknesses, and positioning gaps
 
+For competitive analyses:
+
+1. Discover candidates from the user's task and target market. Search category terms independently of the seed list, then expand with alternatives queries and product comparison titles. Check likely category leaders before narrowing to niche products. Record the source, date, market and metric for each scale estimate. Rank only comparable measures. Keep products with sparse disclosures in scope and flag uncertain tier assignments.
+2. Apply the same evidence standard to every product, including the user's. For material differences, identify the plan or version and distinguish vendor claims, documented steps and firsthand results. If evidence is missing, record the pages checked and date, and mark the capability unknown. Claims of absence need affirmative evidence. Claim exclusivity only within a verified comparison set; a feature difference alone cannot establish a durable moat.
+3. End the report with a 15-minute hands-on checklist for the three products whose results could most change the decision (or all candidates if fewer). Allow about five minutes each. Give each product's entry point, account or plan prerequisite, the same representative input and task, concrete steps, and an observable pass condition. Leave space for the actual outcome or blocking step. Mark unexecuted checks as pending.
+
 ### Market Sizing
 Use:
 - top-down estimates from reports or public datasets
